@@ -1,0 +1,224 @@
+.image-overlay-container {
+  width: 100%;
+  margin: 20px 0;
+}
+
+.image-wrapper {
+  position: relative;
+  display: inline-block;
+  width: 100%;
+  max-width: 100%;
+  margin-bottom: 20px;
+  background-color: #f5f5f5;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.assembly-image {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.overlay-svg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+}
+
+.bbox-group {
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.bbox-group:hover .bbox-rect {
+  fill: rgba(255, 193, 7, 0.4);
+  stroke-width: 3;
+}
+
+.bbox-rect {
+  fill: rgba(0, 123, 255, 0.2);
+  stroke: #007bff;
+  stroke-width: 2;
+  transition: all 0.2s ease;
+}
+
+.bbox-group.hovered .bbox-rect {
+  fill: rgba(255, 193, 7, 0.5);
+  stroke: #ff9800;
+  stroke-width: 3;
+}
+
+.bbox-group.selected .bbox-rect {
+  fill: rgba(76, 175, 80, 0.4);
+  stroke: #4caf50;
+  stroke-width: 3;
+}
+
+.component-details {
+  background-color: #f8f9fa;
+  border: 2px solid #007bff;
+  border-radius: 8px;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+.component-details h3 {
+  margin-top: 0;
+  color: #007bff;
+  font-size: 1.3rem;
+}
+
+.component-details p {
+  margin: 10px 0;
+  color: #333;
+  line-height: 1.6;
+}
+
+.component-details strong {
+  color: #007bff;
+}
+
+.locations-list {
+  background-color: #ffffff;
+  border-left: 4px solid #007bff;
+  padding: 15px;
+  margin: 15px 0;
+  border-radius: 4px;
+}
+
+.locations-list p {
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.locations-list ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.locations-list li {
+  padding: 8px 12px;
+  margin: 5px 0;
+  background-color: #f0f7ff;
+  border-radius: 4px;
+  color: #333;
+  font-family: 'Courier New', monospace;
+  font-size: 0.95rem;
+}
+
+/* Modal styling for inline modal shown under images and overlay modal */
+.inline-modal {
+  margin-top: 12px;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  padding: 0 12px;
+}
+
+.inline-modal .card {
+  width: 100%;
+  max-width: 640px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+  border-radius: 10px;
+  overflow: hidden;
+  transform-origin: top center;
+  animation: slideDown 180ms ease-out;
+}
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-6px) scale(0.995); }
+  to   { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+/* Tighter form input styling inside modal */
+.inline-modal input[type="number"] {
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  padding: 6px 8px;
+  width: 64px;
+  background: #fff;
+}
+
+/* Overlay modal backdrop tweaks (for non-inline usage in modal.jsx) */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0,0,0,0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 60;
+}
+
+.modal-backdrop .card {
+  box-shadow: 0 12px 40px rgba(2,6,23,0.4);
+  border-radius: 12px;
+}
+
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .image-wrapper {
+    margin-bottom: 15px;
+  }
+
+  .overlay-svg {
+    width: 100%;
+    height: 100%;
+  }
+
+  .bbox-rect {
+    stroke-width: 1.5;
+  }
+  .bbox-group.hovered .bbox-rect,
+  .bbox-group.selected .bbox-rect {
+    stroke-width: 2;
+  }
+
+  .component-details {
+    padding: 15px;
+  }
+
+  .component-details h3 {
+    font-size: 1.1rem;
+  }
+
+  .component-details p {
+    font-size: 0.9rem;
+    margin: 8px 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .image-overlay-container {
+    margin: 15px 0;
+  }
+
+  .image-wrapper {
+    margin-bottom: 10px;
+  }
+
+  .bbox-rect {
+    stroke-width: 1;
+  }
+
+  .component-details {
+    padding: 12px;
+  }
+
+  .component-details h3 {
+    font-size: 1rem;
+    margin-bottom: 10px;
+  }
+
+  .component-details p {
+    font-size: 0.85rem;
+    margin: 5px 0;
+  }
+}

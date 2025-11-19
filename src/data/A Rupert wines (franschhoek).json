@@ -1,0 +1,26 @@
+[
+  {
+    "componentId": "M00512",
+    "parts": [
+      {
+        "id": "A0000019",
+        "drawingNo": "1",
+        "name": "PLATFORM",
+        "english": "PLATFORM",
+        "x": 40,
+        "y": 65,
+        "details": "Platform component"
+      },
+      {
+        "id": "A0000055",
+        "drawingNo": "2",
+        "name": "UPPER CENTRAL",
+        "english": "UPPER CENTRAL", 
+        "x": 45,
+        "y": 30,
+        "details": "Upper central component"
+      }
+     
+    ]
+  }
+]
