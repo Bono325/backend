@@ -18,7 +18,7 @@ export default function AdminDashboard() {
   const [components, setComponents] = useState([]);
   const [parts, setParts] = useState([]);
 
-  const API_BASE = process.env.REACT_APP_API_BASE || 'http://192.217.6.169:4000';
+  const API_BASE = process.env.REACT_APP_API_BASE || 'https://backend-1-2fi6.onrender.com';
 
   useEffect(() => {
     // Optionally fetch current data on mount
