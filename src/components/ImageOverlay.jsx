@@ -9,9 +9,8 @@ const ImageOverlay = ({ parts, hoveredComponent, imageName, quantities = {}, onQ
   const handleBoxClick = (part) => {
     setSelectedComponent(selectedComponent?.id === part.id ? null : part);
   };
-
   return (
-    <div className="image-overlay-container" style={{ width: '100%', height: '80vh', position: 'relative' }}>
+    <div className="image-overlay-container" style={{ width: '80%', height: '80vh', position: 'relative' }}>
       <TransformWrapper
         initialScale={1}
         minScale={0.5}
@@ -23,14 +22,14 @@ const ImageOverlay = ({ parts, hoveredComponent, imageName, quantities = {}, onQ
         <TransformComponent>
           <div className="image-wrapper" style={{ position: 'relative', width: '100%', height: '100%' }}>
             <img
-              src={`/${imageName || 'page2_fullpage.png'}`}
+              src={imageName}
               alt="Assembly"
               style={{ width: '100%', height: '100%', objectFit: 'contain', display: 'block' }}
             />
 
             {/* SVG overlay scaled to image container */}
             <svg 
-              className="overlay-svg"
+              className="overlay-svg" 
               viewBox="0 0 2339 1653"
               preserveAspectRatio="xMidYMid meet"
               style={{ position: 'absolute', top: 0, left: 0, width: '100%', height: '100%' }}

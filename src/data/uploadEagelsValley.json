@@ -1,0 +1,219 @@
+[
+    {
+        "company": "EagelsValley",
+        "machines": [
+            {
+                "name": "Gunter 33318 - 6970729",
+                "model": "Gunter 33318",
+                "component_pages": [
+                    {
+                        "componentNo": "6012078",
+                        "image": "6012078.png",
+                        "parts": [
+                            {
+                            "id": "6120027",
+                            "drawingNo": "1",
+                            "name": "holder",
+                            "Dimensions": "1.4301\tBl. 3",
+                            "english": "holder",
+                            "x": 95,
+                            "y": 514,
+                            "locations": [
+                                { "bbox_x": 95, "bbox_y": 514, "bbox_width": 52, "bbox_height": 53 }
+                            ],
+                            "details": "holder."
+                            },
+                            {
+                            "id": "1651020",
+                            "drawingNo": "2",
+                            "name": "spring washer",
+                            "english": "spring washer",
+                            "x": 40,
+                            "y": 65,
+                            "locations": [
+                                { "bbox_x": 99, "bbox_y": 863, "bbox_width": 43, "bbox_height": 37 },
+                                { "bbox_x": 389, "bbox_y": 1370, "bbox_width": 57, "bbox_height": 61 }
+                            ],
+                            "details": "spring washer"
+                            },
+                            {
+                            "id": "1530230",
+                            "drawingNo": "3",
+                            "name": "hexagon head screw",
+                            "Dimensions": "1.4301\tDIN EN 24017 - M20 x 30",
+                            "english": "hexagon head screw",
+                            "x": 40,
+                            "y": 65,
+                            "locations": [
+                                { "bbox_x": 102, "bbox_y": 941, "bbox_width": 48, "bbox_height": 47 }
+                            ],
+                            "details": "hexagon head screw"
+                            },
+                            {
+                            "id": "1141021",
+                            "drawingNo": "4",
+                            "name": "geared motor",
+                            "Dimensions": "K713SG 0590 ED704U",
+                            "english": "geared motor",
+                            "x": 40,
+                            "y": 65,
+                            "locations": [
+                                { "bbox_x": 903, "bbox_y": 352, "bbox_width": 59, "bbox_height": 64 }
+                            ],
+                            "details": "geared motor"
+                            },
+                            {
+                            "id": "1641019",
+                            "drawingNo": "5",
+                            "name": "washer",
+                            "Dimensions": "1.4301\tDIN 125 - A 13",
+                            "english": "washer",
+                            "x": 40,
+                            "y": 65,
+                            "locations": [
+                                { "bbox_x": 905, "bbox_y": 603, "bbox_width": 55, "bbox_height": 55 }
+                            ],
+                            "details": "washer"
+                            },
+                            {
+                            "id": "1651012",
+                            "drawingNo": "6",
+                            "name": "spring washer",
+                            "Dimensions": "1.4301\tDIN 127 - A 12",
+                            "english": "spring washer",
+                            "x": 40,
+                            "y": 65,
+                            "locations": [
+                                { "bbox_x": 909, "bbox_y": 702, "bbox_width": 54, "bbox_height": 51 },
+                                { "bbox_x": 710, "bbox_y": 1294, "bbox_width": 43, "bbox_height": 51 }
+                            ],
+                            "details": "spring washer"
+                            },
+                            {
+                            "id": "1530120",
+                            "drawingNo": "7",
+                            "name": "hexagon head screw",
+                            "Dimensions": "1.4301\tISO 24017 - M10x30",
+                            "english": "hexagon head screw",
+                            "x": 40,
+                            "y": 65,
+                            "locations": [
+                                { "bbox_x": 918, "bbox_y": 785, "bbox_width": 48, "bbox_height": 57 }
+                            ],
+                            "details": "hexagon head screw"
+                            },
+                            {
+                            "id": "6117051",
+                            "drawingNo": "8",
+                            "name": "holder",
+                            "Dimensions": "1.4301\tBl. 2",
+                            "english": "holder",
+                            "x": 40,
+                            "y": 65,
+                            "locations": [
+                                { "bbox_x": 921, "bbox_y": 869, "bbox_width": 47, "bbox_height": 53 }
+                            ],
+                            "details": "holder"
+                            },
+                            {
+                            "id": "3512004",
+                            "drawingNo": "9",
+                            "name": "switch",
+                            "Dimensions": "Kunstoff\tFL 10-180L-11P -1665-1",
+                            "english": "switch",
+                            "x": 40,
+                            "y": 65,
+                            "locations": [
+                                { "bbox_x": 921, "bbox_y": 959, "bbox_width": 50, "bbox_height": 57 }
+                            ],
+                            "details": "switch"
+                            },
+                            {
+                            "id": "1530234",
+                            "drawingNo": "10",
+                            "name": "hexagon head screw",
+                            "Dimensions": "1.4301\tDIN EN 24017 - M20 x 50",
+                            "english": "hexagon head screw",
+                            "x": 40,
+                            "y": 65,
+                            "locations": [
+                                { "bbox_x": 291, "bbox_y": 1368, "bbox_width": 66, "bbox_height": 58 }
+                            ],
+                            "details": "hexagon head screw"
+                            },
+                            {
+                            "id": "1640041",
+                            "drawingNo": "11",
+                            "name": "washer",
+                            "Dimensions": "1.4301\tDIN 9021 - 22",
+                            "english": "washer",
+                            "x": 40,
+                            "y": 65,
+                            "locations": [
+                                { "bbox_x": 544, "bbox_y": 1371, "bbox_width": 53, "bbox_height": 55 }
+                            ],
+                            "details": "washer"
+                            },
+                            {
+                            "id": "1530150",
+                            "drawingNo": "12",
+                            "name": "hexagon head screw",
+                            "Dimensions": "1.4301\tDIN EN 24017 - M12 x 30",
+                            "english": "hexagon head screw",
+                            "x": 40,
+                            "y": 65,
+                            "locations": [
+                                { "bbox_x": 799, "bbox_y": 1278, "bbox_width": 57, "bbox_height": 61 }
+                            ],
+                            "details": "hexagon head screw"
+                            },
+                            {
+                            "id": "6117050",
+                            "drawingNo": "13",
+                            "name": "sensor lug",
+                            "Dimensions": "1.4301\tBl. 2",
+                            "english": "sensor lug",
+                            "x": 40,
+                            "y": 65,
+                            "locations": [
+                                { "bbox_x": 916, "bbox_y": 1278, "bbox_width": 64, "bbox_height": 55 }
+                            ],
+                            "details": "sensor lug"
+                            },
+                            {
+                            "id": "6445217",
+                            "drawingNo": "14",
+                            "name": "drive shaft",
+                            "Dimensions": "1.4301\tSchweissgruppe",
+                            "english": "drive shaft",
+                            "x": 40,
+                            "y": 65,
+                            "locations": [
+                                { "bbox_x": 1673, "bbox_y": 1128, "bbox_width": 54, "bbox_height": 65 }
+                            ],
+                            "details": "drive shaft"
+                            }
+                        ]
+                    },
+                    {
+                    "componentNo": "6012079",
+                    "image": "6012079.png",
+                    "parts": [
+                            { "id": "6412071", "drawingNo": "1", "name": "knurled knob", "Dimensions": "Rd. 60 x 97", "english": "knurled knob", "x": 40, "y": 65, "locations": [ { "bbox_x": 201, "bbox_y": 66, "bbox_width": 60, "bbox_height": 52 } ], "details": "knurled knob" },
+                            { "id": "6412049", "drawingNo": "2", "name": "locking wheel", "Dimensions": "Rd. 60 x 32", "english": "locking wheel", "x": 40, "y": 65, "locations": [ { "bbox_x": 302, "bbox_y": 66, "bbox_width": 62, "bbox_height": 52 } ], "details": "locking wheel" },
+                            { "id": "1590000", "drawingNo": "3", "name": "thrust piece", "Dimensions": "GN 615-M8-KN", "english": "thrust piece", "x": 40, "y": 65, "locations": [ { "bbox_x": 442, "bbox_y": 62, "bbox_width": 66, "bbox_height": 58 } ], "details": "thrust piece" },
+                            { "id": "1530121", "drawingNo": "4", "name": "hexagon head screw", "Dimensions": "DIN EN 24017 - M10 x 35", "english": "hexagon head screw", "x": 40, "y": 65, "locations": [ { "bbox_x": 650, "bbox_y": 60, "bbox_width": 66, "bbox_height": 60 } ], "details": "hexagon head screw" },
+                            { "id": "1651010", "drawingNo": "5", "name": "spring washer", "Dimensions": "DIN 127 - A 10", "english": "spring washer", "x": 40, "y": 65, "locations": [ { "bbox_x": 781, "bbox_y": 58, "bbox_width": 68, "bbox_height": 58 } ], "details": "spring washer" },
+                            { "id": "6108176", "drawingNo": "6", "name": "motor plate", "Dimensions": "Bl. 10", "english": "motor plate", "x": 40, "y": 65, "locations": [ { "bbox_x": 869, "bbox_y": 58, "bbox_width": 60, "bbox_height": 64 } ], "details": "motor plate" },
+                            { "id": "6412013", "drawingNo": "7", "name": "carrier bolt", "Dimensions": "SW19 x 369", "english": "carrier bolt", "x": 40, "y": 65, "locations": [ { "bbox_x": 1011, "bbox_y": 62, "bbox_width": 68, "bbox_height": 56 } ], "details": "carrier bolt" },
+                            { "id": "6412057", "drawingNo": "8", "name": "hollow shaft for tape drive", "Dimensions": "Rd. 45 x 251", "english": "hollow shaft for tape drive", "x": 40, "y": 65, "locations": [ { "bbox_x": 207, "bbox_y": 703, "bbox_width": 64, "bbox_height": 56 } ], "details": "hollow shaft for tape drive" },
+                            { "id": "1141014", "drawingNo": "9", "name": "gear", "Dimensions": "K302SG 0230 D80L4", "english": "gear", "x": 40, "y": 65, "locations": [ { "bbox_x": 506, "bbox_y": 697, "bbox_width": 70, "bbox_height": 60 } ], "details": "gear" },
+                            { "id": "1651008", "drawingNo": "10", "name": "spring washer", "Dimensions": "DIN 127 - A 8", "english": "spring washer", "x": 40, "y": 65, "locations": [ { "bbox_x": 865, "bbox_y": 697, "bbox_width": 80, "bbox_height": 66 } ], "details": "spring washer" },
+                            { "id": "1530091", "drawingNo": "11", "name": "hexagon head screw", "Dimensions": "DIN EN 24017 - M8 x 35", "english": "hexagon head screw", "x": 40, "y": 65, "locations": [ { "bbox_x": 975, "bbox_y": 695, "bbox_width": 74, "bbox_height": 66 } ], "details": "hexagon head screw" }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

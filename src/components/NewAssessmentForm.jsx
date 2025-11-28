@@ -36,7 +36,7 @@ export default function NewAssessmentForm({ onClose, onSubmit }) {
       model: '',
       serialNumber: '',
       workDescription: '',
-      noteForService: ''
+      noteForService: 'AN ASSESSMENT WILL BE DONE DURING THIS JOB AND ADDITIONAL REPAIRS NEEDED WILL BE QUOTED SEPARATELY'
     });
   };
 
